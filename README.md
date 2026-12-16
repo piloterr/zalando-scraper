@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Zalando Product API](#zalando-product-api) | `/v2/zalando/product` | 1 | Read a Zalando product page. The shop and the currency follow the URL host. |
-| [Zalando Search API](#zalando-search-api) | `/v2/zalando/search` | 1 | Search a Zalando country shop. region is the host suffix (at, be, bg, ch, co.uk, cz, de, dk, ee, es, fi, fr, gr, hr, hu, ie, it, lt, lu, lv, nl, no, pl, pt, ro, se, si, sk). A keyword opens that shop. A full URL keeps its host. |
+| [Zalando Product API](#zalando-product-api) | `/v2/zalando/product` | 100 | Read a Zalando product page. The shop and the currency follow the URL host. |
+| [Zalando Search API](#zalando-search-api) | `/v2/zalando/search` | 100 | Search a Zalando country shop. region is the host suffix (at, be, bg, ch, co.uk, cz, de, dk, ee, es, fi, fr, gr, hr, hu, ie, it, lt, lu, lv, nl, no, pl, pt, ro, se, si, sk). A keyword opens that shop. A full URL keeps its host. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read a Zalando product page. The shop and the currency follow the URL host.
 
-`GET | POST https://api.piloterr.com/v2/zalando/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zalando/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -197,7 +197,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search a Zalando country shop. region is the host suffix (at, be, bg, ch, co.uk, cz, de, dk, ee, es, fi, fr, gr, hr, hu, ie, it, lt, lu, lv, nl, no, pl, pt, ro, se, si, sk). A keyword opens that shop. A full URL keeps its host.
 
-`GET | POST https://api.piloterr.com/v2/zalando/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zalando/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -385,7 +385,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/zalando/product` **1**, `/v2/zalando/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/zalando/product` **100**, `/v2/zalando/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Zalando API return?
 
