@@ -9,14 +9,14 @@
 The **Piloterr Zalando Scraper API** lets you extract public data from Zalando as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **Zalando Product API** — Read a Zalando product page.
-- **Zalando Search API** — Search a Zalando country shop.
+- **Zalando Search API** — Zalando search API: search one of 28 Zalando country shops by keyword or URL, with brand, name, SKU, price, images and pagination.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [Zalando Product API](#zalando-product-api) | `/v2/zalando/product` | 100 | Read a Zalando product page. The shop and the currency follow the URL host. |
-| [Zalando Search API](#zalando-search-api) | `/v2/zalando/search` | 100 | Search a Zalando country shop. region is the host suffix (at, be, bg, ch, co.uk, cz, de, dk, ee, es, fi, fr, gr, hr, hu, ie, it, lt, lu, lv, nl, no, pl, pt, ro, se, si, sk). A keyword opens that shop. A full URL keeps its host. |
+| [Zalando Search API](#zalando-search-api) | `/v2/zalando/search` | 100 | Zalando search API |
 
 ## Table of contents
 
@@ -195,7 +195,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Zalando Search API
 
-Search a Zalando country shop. region is the host suffix (at, be, bg, ch, co.uk, cz, de, dk, ee, es, fi, fr, gr, hr, hu, ie, it, lt, lu, lv, nl, no, pl, pt, ro, se, si, sk). A keyword opens that shop. A full URL keeps its host.
+Zalando search API: search one of 28 Zalando country shops by keyword or URL, with brand, name, SKU, price, images and pagination.
 
 `GET | POST https://api.piloterr.com/v2/zalando/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -372,6 +372,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — Zalando plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
